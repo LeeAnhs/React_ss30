@@ -1,0 +1,74 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.15);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  min-width: 340px;
+  box-shadow: 0 4px 24px #e0e7ef;
+  padding: 28px;
+  position: relative;
+}
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.icon {
+  color: #ef4444;
+  font-size: 28px;
+  margin-right: 12px;
+}
+.title {
+  font-weight: 700;
+  font-size: 18px;
+}
+.close {
+  position: absolute;
+  right: 16px;
+  top: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+}
+.body {
+  margin-bottom: 24px;
+  color: #222;
+  font-size: 16px;
+}
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.buttonCancel {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #222;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+.buttonDelete {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #ef4444;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}

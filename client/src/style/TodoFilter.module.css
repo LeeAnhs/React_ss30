@@ -1,0 +1,23 @@
+.filter {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+.tab {
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #f3f4f6;
+  color: #222;
+}
+.tabActive {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 2px 8px #e0e7ef;
+  cursor: default;
+}
